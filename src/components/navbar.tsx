@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Mail, Menu, X } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { cn } from "@/lib/utils";
@@ -55,7 +55,7 @@ const Navbar = () => {
           scrolled ? "h-18" : "h-20"
         }`}
       >
-        <Link to="/" className="flex items-center gap-2 group">
+        <a href="#hero" className="flex items-center gap-2 group">
           <img
             src="/meta/logo.png"
             alt="شعار الموقع"
@@ -63,7 +63,7 @@ const Navbar = () => {
               "w-auto h-18 object-contain drop-shadow-[0_0_8px_rgba(212,175,55,0.2)] transition-all duration-300"
             )}
           />
-        </Link>
+        </a>
 
         <nav className="hidden md:flex items-center gap-8">
           {navs.map((n) => (
